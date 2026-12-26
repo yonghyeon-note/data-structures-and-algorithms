@@ -1,0 +1,17 @@
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int A[5];                   // [메모리] 스택
+    A[0] = 12;
+    A[1] = 15;
+    A[2] = 25;
+
+    cout << sizeof(A) << endl;  // 20byte
+    cout << A[1] << endl;       // 15
+    printf("%d\n", A[2]);       // 25
+
+    return 0;
+}
